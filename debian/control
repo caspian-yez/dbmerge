@@ -1,0 +1,17 @@
+Source: python3-dbmerge
+Section: python
+Maintainer: Pavel Sobolev <pavel9sobolev@gmail.com>
+Priority: optional
+Build-Depends:
+	debhelper,
+	python3-all
+
+Package: python3-dbmerge
+Architecture: all
+Multi-Arch: foreign
+Depends:
+	${misc:Depends},
+	${python3:Depends},
+	python3-alembic,
+	python3-sqlalchemy
+Description: dbmerge

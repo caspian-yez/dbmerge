@@ -1,3 +1,7 @@
+python3-dbmerge (2.7.2) UNRELEASED; urgency=medium
+
+ -- Pavel Sobolev <pavel9sobolev@gmail.com>  Fri, 27 Nov 2026 09:32:46 +0300
+
 python3-dbmerge (1.0.24) UNRELEASED; urgency=medium
 
  -- Pavel Sobolev <pavel9sobolev@gmail.com>  Fri, 18 Sep 2026 02:31:31 +0800
